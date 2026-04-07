@@ -6,4 +6,7 @@ edition = "2024"
 [dependencies]
 anyhow = "1.0"
 serde = { version = "1.0", features = ["derive"] }
-tokio = { version = "1.0", features = ["full"] }
+serde_json = "1.0"
+tokio = { version = "1.0", features = ["full", "time"] }
+reqwest = { version = "0.12", features = ["json"] }
+dotenv = "0.15"

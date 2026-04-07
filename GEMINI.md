@@ -14,3 +14,6 @@
 ## Architecture Guidelines
 - Favor composition over inheritance.
 - Keep the "Main" entry point thin; move logic to `lib.rs`.
+
+## Governance Standards
+- Lenient evaluation: If data lake metadata is missing a schema or an owner, it should trigger an agent warning but still be approved/accepted for further review instead of being strictly rejected.
